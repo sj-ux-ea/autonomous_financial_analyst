@@ -1,5 +1,7 @@
 # Autonomous Financial Analyst
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sj-ux-ea/autonomous_financial_analyst/blob/main/autonomous-financial-analyst.ipynb)
+
 I'm Shubhra, an enterprise architect. This project starts with a plain LLM prompt and turns it into an agent that decides what evidence it needs, collects it with tools and then gives an investment view. The answer rests on tool results and documents, not only on what the model already knows.
 
 ```mermaid
